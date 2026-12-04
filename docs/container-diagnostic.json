@@ -1,0 +1,22 @@
+{
+  "phase": "00",
+  "os": "Linux",
+  "os_release": "6.18.64",
+  "python": "3.13.5",
+  "mode": "C",
+  "status": "unverified",
+  "adapters": [],
+  "selected_interface": null,
+  "polling": null,
+  "errors": [
+    "iw: [Errno 2] No such file or directory: 'iw'",
+    "No wireless interface found in this environment.",
+    "Connect to your authorized access point and select an interface explicitly if multiple are connected."
+  ],
+  "occupancy_estimate": null,
+  "limitations": [
+    "No person detection or counting implemented.",
+    "No CSI samples acquired.",
+    "Signal changes are not evidence of human presence."
+  ]
+}

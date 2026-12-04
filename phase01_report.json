@@ -1,0 +1,22 @@
+{
+  "phase": "01",
+  "metric": "rssi",
+  "unit": "dBm",
+  "source": "WlanQueryInterface RSSI",
+  "attempts": 120,
+  "successful_polls": 120,
+  "elapsed_s": 60.001,
+  "successful_poll_hz": 2.0,
+  "distinct_values": 17,
+  "minimum": -53.0,
+  "maximum": -37.0,
+  "mean": -41.833333333333336,
+  "population_stddev": 3.531603350069515,
+  "quality_at_ceiling_fraction": null,
+  "physical_sample_rate_hz": null,
+  "status": "variable",
+  "occupancy_estimate": null,
+  "note": "Polls may be cached or quantized. Variability does not establish human presence.",
+  "errors": [],
+  "diagnostic_notes": []
+}
